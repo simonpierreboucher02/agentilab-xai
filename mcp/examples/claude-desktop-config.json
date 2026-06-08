@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "xai": {
+      "command": "node",
+      "args": ["/absolute/path/to/xai-mcp.mjs"],
+      "env": {
+        "XAI_API_KEY": "xai-your-key",
+        "XAI_API_BASE_URL": "https://api.x.ai/v1",
+        "XAI_TIMEOUT_MS": "60000",
+        "XAI_MAX_RETRIES": "3",
+        "LOG_LEVEL": "info"
+      }
+    }
+  }
+}

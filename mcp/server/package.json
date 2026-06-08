@@ -1,0 +1,46 @@
+{
+  "name": "xai-mcp",
+  "version": "1.0.0",
+  "description": "Production-ready Model Context Protocol (MCP) server for the xAI (Grok) API: OpenAI-compatible chat, model catalog, Grok Imagine image generation, tokenizer, API key info, and a generic passthrough.",
+  "type": "module",
+  "bin": {
+    "xai-mcp": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:live": "tsx tests/live-integration.ts",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "xai",
+    "grok",
+    "llm",
+    "chat",
+    "image-generation",
+    "ai"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}

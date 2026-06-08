@@ -1,0 +1,30 @@
+{
+  "id": "xai",
+  "name": "xAI (Grok)",
+  "description": "xAI's Grok API behind a single OpenAI-compatible endpoint — chat, reasoning, vision, image generation (Grok Imagine), and tokenization — with typed errors, automatic retries, and strict key redaction.",
+  "website": "https://x.ai",
+  "docsUrl": "https://docs.x.ai",
+  "categories": ["AI Model Providers", "Image Generation"],
+  "tags": ["llm", "grok", "xai", "openai-compatible", "chat", "reasoning", "vision", "image-generation", "agents"],
+  "auth": "Bearer token (Authorization header) with an xai- key.",
+  "pricing": "Usage-based: per-token for language models, per-image for Grok Imagine.",
+  "docs": { "api": true, "mcp": true, "skill": true },
+  "mcpTools": [
+    "xai_chat",
+    "xai_models",
+    "xai_image",
+    "xai_tokenize",
+    "xai_key",
+    "xai_request"
+  ],
+  "envVars": ["XAI_API_KEY"],
+  "featured_files": [
+    "api-docs/README.md",
+    "api-docs/02-api-reference/01-chat-completions.md",
+    "mcp/README.md",
+    "mcp/docs/03-tools-reference.md",
+    "skill/SKILL.md"
+  ],
+  "fetch_base_url": "https://www.agentilab.ai/fetch/xai",
+  "logo": "/logos/providers/xai.png"
+}
